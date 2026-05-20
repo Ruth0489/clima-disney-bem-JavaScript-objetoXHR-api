@@ -11,6 +11,7 @@
    - CSS
    - Bootstrap
    - JavaScript
+   - Open-Mateo API
    
 
    
@@ -73,9 +74,60 @@ La aplicación calcula automáticamente:
 - cantidad de días nevados
 - resumen del clima semanal
 
+## Clases Utilizadas
+
+###
+clase que representa cada ciudad/lugar de la aplicación.
+
+Propiedades
+- nombre
+- latitud
+- longitud
+- imagen
+
+### WeatherApp
+Clase pricipal encargada de:
+- Obtener datos desde la API
+- Renderizar Home
+- Renderizar detalles
+- Calcular estadisticas
+- Generar alertas climáticas
+- Manejar errores de carga
+
+## API utilizada
+
+Open-Meteo:
+
+https://open.meteo.com/
+
+La aplicacion utiliza fetch() y async/ await para optener datos reales del clima y pronostico semanal.
+
+## Funcionalidades
+
+- Clima actual en tiempo real
+- Pronóstico semanal
+- Estadisticas climáticas
+- Alertas de clima
+- Manejo de errores 
+- Render dinamico del DOM
+- Navegacion entre Home y Detalles
+
+## Estadisticas calculadas
+
+- Temperatura mínima
+- Temperatura máxima
+- Temperatura promedio
+- Días soleados 
+- Días lluviosos
+- Días fríos
+
+
+
 
  ## Autor
 
  https://github.com/Ruth0489/clima-disney-bem-JavaScript
+ clima-disney-bem-JavaScript-objetoXHR-api
 
+ 
 Ruth
