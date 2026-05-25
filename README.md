@@ -127,7 +127,6 @@ La aplicacion utiliza fetch() y async/ await para optener datos reales del clima
  ## Autor
 
  https://github.com/Ruth0489/clima-disney-bem-JavaScript
- clima-disney-bem-JavaScript-objetoXHR-api
-
+https://github.com/Ruth0489/clima-disney-bem-JavaScript-objetoXHR-api.git
  
 Ruth
